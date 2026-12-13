@@ -9,8 +9,6 @@ const syncModels = async () => {
     await Blog.sync({ alter: true });
 }
 
-Blog.sync();
-
 module.exports = {
     Blog,
     User,
